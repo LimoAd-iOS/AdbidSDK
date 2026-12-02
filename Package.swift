@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "AdbidSDK",
             url: "https://github.com/LimoAd-iOS/AdbidSDK/releases/download/2.1.12/AdbidSDK.xcframework.zip",
-            checksum: "d654c454c3025236c6f1cb2b919c804f693436de19a1ab620af135e4a7a5c8cd"
+            checksum: "7ec85c8231b61176355312c5eb32b6221bbf425597f5665c3b9e8129996fe4a8"
         ),
         .binaryTarget(
             name: "LeadmoadAdSDK",
